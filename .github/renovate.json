@@ -12,6 +12,12 @@
       "groupName": "npm minor",
       "matchManagers": ["npm"],
       "matchUpdateTypes": ["minor", "patch"]
+    },
+    {
+      "description": "The pnpm version in packageManager is pinned per AppSec review VULN-545; change it manually only after AppSec approves a new version.",
+      "matchManagers": ["npm"],
+      "matchDepTypes": ["packageManager"],
+      "enabled": false
     }
   ]
 }
